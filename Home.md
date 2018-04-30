@@ -3,8 +3,8 @@
 
 `#view first few rows`<br>
 `head(mydata)`
-![](https://www.google.com/imgres?imgurl=https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat03.jpg/1200px-Cat03.jpg&imgrefurl=https://en.wiktionary.org/wiki/cat&h=1199&w=1200&tbnid=hMjxy8pUhhc4QM:&tbnh=186&tbnw=186&usg=__DVEjmLpdfqU82ZhYHXwW2f8XdU8%3D&vet=10ahUKEwjwpOnMqeHaAhVqU98KHbz1A8UQ_B0I-gEwEA..i&docid=3aBlXpmFZqFG2M&itg=1&sa=X&ved=0ahUKEwjwpOnMqeHaAhVqU98KHbz1A8UQ_B0I-gEwEA)
 
+![data_example](https://www.pinterest.com/pin/419327415299459414/)
 #view structure of data
 str(mydata)
 
