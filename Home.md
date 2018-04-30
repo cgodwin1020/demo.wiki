@@ -18,4 +18,7 @@
 `var_names <- c("mws_class", "gender")`<br>
 `mydata[var_names] <- lapply(mydata[var_names], as.factor)`
 
+`#remove subject column`<br>
+`mydata <- select(mydata, -subject)`
+
 
