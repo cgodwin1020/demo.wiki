@@ -53,3 +53,8 @@
 
 `summary(model_fit)`<br>
 ![model_example](https://i.pinimg.com/originals/82/a9/24/82a9248c1df519b59e2dbf6fb6cd6369.png)
+
+`model_fit$results`
+![model_example2](https://i.pinimg.com/originals/b6/b9/1e/b6b91e0276d95fc6a971d6954e491dd0.png)
+
+
