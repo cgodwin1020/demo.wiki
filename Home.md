@@ -58,3 +58,18 @@
 ![model_example2](https://i.pinimg.com/originals/b6/b9/1e/b6b91e0276d95fc6a971d6954e491dd0.png)
 
 
+#inspect a few other things<br>
+#variable importance<br>
+`varImp(object=model_fit)`<br>
+![varimp_example](https://i.pinimg.com/originals/45/d6/4e/45d64e4a84bff16b4fd69cd0dc63822c.png)
+
+
+#testing multicolliearity<br>
+#first run glm function version for ease for future functions<br>
+`model_glm_version <- glm(mws_class ~ ., data = trainset, family = binomial())`<br>
+`vif(model_glm_version)`
+<br>
+![vif_example](https://i.pinimg.com/originals/d0/a6/5d/d0a65db7ee656c49438bea811f7033ea.png)
+
+
+
