@@ -4,19 +4,18 @@
 #view first few rows<br>
 `head(mydata)`
 
-![data_example](https://i.pinimg.com/originals/59/b8/9d/59b89d12c93998503122dfd351ce105b.png)
+![mydata_example](https://i.pinimg.com/originals/be/16/83/be1683f195af4ed2aaeed655df29464d.png)
 
 #view structure of data<br>
 `str(mydata)`
 
-![str_example](https://i.pinimg.com/originals/38/a8/3a/38a83a39fc0cab9334319d6b2b163af6.png)
+![str_example](https://i.pinimg.com/originals/32/14/96/3214960865c838db58e0bbda08b301e3.png)
+
 
 #preparing data<br>
 #convert columns to correct type<br>
-`var_names <- c("intel_score", "age") `<br>
-`mydata[var_names] <- lapply(mydata[var_names], as.numeric) `<br>
-`var_names <- c("mws_class", "gender")`<br>
-`mydata[var_names] <- lapply(mydata[var_names], as.factor)`
+`mydata$mws_class <- as.factor(mydata$mws_class)`
+`mydata$age <- as.numeric(mydata$age)`
 
 #remove subject column<br>
 `mydata <- select(mydata, -subject)`
@@ -29,7 +28,7 @@
 #get descriptive stats for each variable<br>
 `summary(mydata)`
 
-![summary_example](https://i.pinimg.com/originals/59/b8/9d/59b89d12c93998503122dfd351ce105b.png)
+![summary_example](https://i.pinimg.com/originals/98/74/1b/98741b3abf219031973c08e071e38980.png)
 
 #visualize data [NEED TO UPDATE THIS]
 
