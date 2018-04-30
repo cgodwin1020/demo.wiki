@@ -31,4 +31,14 @@
 
 ![summary_example](https://i.pinimg.com/originals/59/b8/9d/59b89d12c93998503122dfd351ce105b.png)
 
+#visualize data [NEED TO UPDATE THIS]
+
+#split into training and testing<br>
+#set seed for reproducibility
+
+`set.seed(101) `<br>
+`sample = sample.split(mydata2$mws_class, SplitRatio = .70)`<br>
+`trainset = subset(mydata2, sample == TRUE)`<br>
+`testset  = subset(mydata2, sample == FALSE)`<br>
+
 
