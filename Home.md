@@ -48,5 +48,8 @@
 
 
 #inspect model<br>
+`model_fit`<br>
+![model_fit](https://i.pinimg.com/originals/a5/5c/67/a55c67f06b35153b35f553b8a744b431.png)
+
 `summary(model_fit)`<br>
 ![model_example](https://i.pinimg.com/originals/82/a9/24/82a9248c1df519b59e2dbf6fb6cd6369.png)
