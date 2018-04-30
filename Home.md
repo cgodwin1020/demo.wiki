@@ -73,3 +73,11 @@
 
 
 
+#run model on test data and calculate accuracy, generate confusion matrix<br>
+#review confusion matrix for accuracy, balanced accuracy, sensitivity, specificity, etc.<br>
+`pred = predict(model_fit, newdata=testset)`<br>
+`accuracy <- table(pred, testset[,"mws_class"])`<br>
+`sum(diag(accuracy))/sum(accuracy)`<br>
+`confusionMatrix(data=pred, testset$mws_class)`
+
+
