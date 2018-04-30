@@ -26,3 +26,9 @@
 
 ![sum_example](https://i.pinimg.com/originals/06/ff/26/06ff268cb9219779b62b8b06d2a5681f.png)
 
+#get descriptive stats for each variable<br>
+`summary(mydata)`
+
+![summary_example](https://i.pinimg.com/originals/59/b8/9d/59b89d12c93998503122dfd351ce105b.png)
+
+
