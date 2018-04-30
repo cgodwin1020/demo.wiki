@@ -46,3 +46,7 @@
 `model_fit <- train(mws_class ~ dan_avg + dmn_fpcn_avg + mean_enorm + intel_score + creativity_score + age + gender,  `
                    `data=trainset, method="glm", family="binomial", trControl = ctrl)`
 
+
+#inspect model<br>
+`summary(model_fit)`<br>
+![model_example](https://i.pinimg.com/originals/82/a9/24/82a9248c1df519b59e2dbf6fb6cd6369.png)
