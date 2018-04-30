@@ -21,4 +21,8 @@
 `#remove subject column`<br>
 `mydata <- select(mydata, -subject)`
 
+`#check for missing values`<br>
+`sum(is.na(mydata))`
+
+![sum_example](https://i.pinimg.com/originals/06/ff/26/06ff268cb9219779b62b8b06d2a5681f.png)
 
