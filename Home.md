@@ -11,5 +11,11 @@
 
 ![str_example](https://i.pinimg.com/originals/09/e2/8e/09e28ebef20687b0589c7b6e18df53b4.png)
 
+`#preparing data`<br>
+`#convert columns to correct type`<br>
+`var_names <- c("intel_score", "age") `<br>
+`mydata[var_names] <- lapply(mydata[var_names], as.numeric) `<br>
+`var_names <- c("mws_class", "gender")`<br>
+`mydata[var_names] <- lapply(mydata[var_names], as.factor)`
 
 
