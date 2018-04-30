@@ -37,8 +37,8 @@
 #set seed for reproducibility
 
 `set.seed(101) `<br>
-`sample = sample.split(mydata2$mws_class, SplitRatio = .70)`<br>
-`trainset = subset(mydata2, sample == TRUE)`<br>
-`testset  = subset(mydata2, sample == FALSE)`<br>
+`sample = sample.split(mydata$mws_class, SplitRatio = .70)`<br>
+`trainset = subset(mydata, sample == TRUE)`<br>
+`testset  = subset(mydata, sample == FALSE)`<br>
 
 
