@@ -97,8 +97,9 @@
 
 
 
-`plot(perform)`
-
-![roc_example](https://i.pinimg.com/originals/1f/07/01/1f070178dfb758108e4dc234a0971af4.png)
-
+`probs <- pred_prob[,2]`<br>
+`probs2 <- prediction(probs, testset$mws_class)`<br>
+`perform <- performance(probs2, measure = "tpr", x.measure = "fpr") `<br>
+`plot(perform)`<br>
+![roc_ex](https://i.pinimg.com/originals/13/df/09/13df09a3dd665486f0fba00a35aa3915.png)
 
