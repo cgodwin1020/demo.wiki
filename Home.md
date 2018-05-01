@@ -68,6 +68,9 @@
 `varImp(object=model_fit)`<br>
 ![varimp_example](https://i.pinimg.com/originals/45/d6/4e/45d64e4a84bff16b4fd69cd0dc63822c.png)
 
+`plot(varImp(object=model_fit),main="Logistic Regression - Variable Importance")`<br>
+![varimp_plot](https://i.pinimg.com/originals/6e/aa/45/6eaa45b97b22595155ae8a3c9ea98970.png)
+
 
 #testing multicolliearity<br>
 #first run glm function version for ease for future functions<br>
