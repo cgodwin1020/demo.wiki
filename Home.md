@@ -48,7 +48,7 @@
 #build logistic regression model with training set; use k-fold cross validation with 10 folds and select based on accuracy
 
 `ctrl <- trainControl(method = "repeatedcv", number = 10, savePredictions = TRUE)`<br>
-`model_fit <- train(mws_class ~ dan_avg + dmn_fpcn_avg + mean_enorm + intel_score + creativity_score + age + gender,  `
+`model_fit <- train(mws_class ~ dan_avg + dmn_fpcn_avg + mean_enorm + creativity_score + age,  `
                    `data=trainset, method="glm", family="binomial", trControl = ctrl)`
 
 
