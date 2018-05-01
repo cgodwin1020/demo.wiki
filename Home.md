@@ -30,7 +30,10 @@
 
 ![summary_example](https://i.pinimg.com/originals/98/74/1b/98741b3abf219031973c08e071e38980.png)
 
-#visualize data [NEED TO UPDATE THIS]
+#visualize data<br>
+#scatterplot matrix depicting scatterplots for each variable pair with loess lines<br>
+#distributions (kernel density plots) of each variable along the diagonal<br>
+![scatter_example](https://i.pinimg.com/originals/9f/a6/01/9fa6019b2148b7c4596aef078192a1bc.png)
 
 #split into training and testing<br>
 #set seed for reproducibility
