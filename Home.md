@@ -33,6 +33,8 @@
 #visualize data<br>
 #scatterplot matrix depicting scatterplots for each variable pair with loess lines<br>
 #distributions (kernel density plots) of each variable along the diagonal<br>
+`scatterplotMatrix(~dan_avg + dmn_fpcn_avg + mean_enorm + creativity_score + age|mws_class, data = mydata, `
+                  `var.labels = colnames(mydata), regLine = FALSE)`
 ![scatter_example](https://i.pinimg.com/originals/9f/a6/01/9fa6019b2148b7c4596aef078192a1bc.png)
 
 #split into training and testing<br>
