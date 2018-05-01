@@ -14,7 +14,7 @@
 
 #preparing data<br>
 #convert columns to correct type<br>
-`mydata$mws_class <- as.factor(mydata$mws_class)`
+`mydata$mws_class <- as.factor(mydata$mws_class)`<br>
 `mydata$age <- as.numeric(mydata$age)`
 
 #remove subject column<br>
