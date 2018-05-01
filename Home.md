@@ -89,15 +89,13 @@
 
 
 #Compute AUC and generate ROC curve<br>
-#use glm function version
 
-`prob <- predict(model_glm_version, newdata=testset, type="response")`<br>
-`pred2 <- prediction(prob, testset$mws_class)`<br>
-`perform <- performance(pred2, measure = "tpr", x.measure = "fpr") `<br>
-`auc <- performance(pred2, measure = "auc")`<br>
-`auc <- auc@y.values[[1]]`<br>
-`auc`<br>
-![auc_example](https://i.pinimg.com/originals/7d/08/8d/7d088d98b4e0794ff09a724a25c461a2.png)
+`obs <- testset$mws_class`<br>
+`auc_obj <- roc(as.numeric(obs), as.numeric(pred))`<br>
+`auc(auc_obj)`<br>
+![auc_example](https://i.pinimg.com/originals/6e/c9/72/6ec9721c23a0cca7be3d5484258db4a7.png)
+
+
 
 `plot(perform)`
 
