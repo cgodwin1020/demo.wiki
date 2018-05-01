@@ -72,14 +72,12 @@
 ![varimp_plot](https://i.pinimg.com/originals/6e/aa/45/6eaa45b97b22595155ae8a3c9ea98970.png)
 
 
-#testing multicolliearity<br>
-#first run glm function version for ease for future functions<br>
-`model_glm_version <- glm(mws_class ~ ., data = trainset, family = binomial())`<br>
-`vif(model_glm_version)`
+#examining vif to test for multicollinearity<br>
+`model_fit2 <- model_fit` #making a copy for the next step<br>
+`model_fit2$finalModel$call[[1]] <- "glm"` #do this because vif function requires object from glm function<br>
+`vif(model_fit2$finalModel)`
 <br>
-![vif_example](https://i.pinimg.com/originals/d0/a6/5d/d0a65db7ee656c49438bea811f7033ea.png)
-
-
+![vif2](https://i.pinimg.com/originals/4d/42/86/4d4286078cbc965f81b660c1488eb510.png)
 
 #run model on test data and calculate accuracy, generate confusion matrix<br>
 #review confusion matrix for accuracy, balanced accuracy, sensitivity, specificity, etc.<br>
